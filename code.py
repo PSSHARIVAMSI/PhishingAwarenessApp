@@ -19,7 +19,7 @@ st.sidebar.title("PhishCheck — Tips & Instructions")
 st.sidebar.markdown("**Quick steps**")
 st.sidebar.write("1. Paste or upload the email text.\n2. Click Analyze.\n3. Review flags, links, and the suggested draft.\n4. Use the AI assistant to refine the message before reporting.")
 
-with st.sidebar.expander("Red flags (quick)", expanded=True):
+with st.sidebar.expander("Red flags (quick)"):
     st.write("- Urgency/pressure language (act now, urgent)")
     st.write("- Requests for credentials or MFA codes")
     st.write("- Unexpected attachments or links")
